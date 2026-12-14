@@ -45,3 +45,5 @@ void bubble_sort(int arr[], int n) {
 ### 4. Как сейчас выглядит вывод `git status`
 
 ![ss](screenshots/screenshot3.PNG)
+
+sort.c отображается в untracked files
