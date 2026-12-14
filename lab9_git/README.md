@@ -40,13 +40,13 @@ void bubble_sort(int arr[], int n) {
 }
 ```
 
-Создал sort.c через nano и функцию внутри файла.
+Создал `sort.c` через `nano` и функцию внутри файла.
 
 ### 4. Как сейчас выглядит вывод `git status`
 
 ![ss](screenshots/screenshot3.PNG)
 
-sort.c отображается в untracked files
+`sort.c` отображается в `untracked files`
 
 ### 5. Добавление файла в `stage` (`add`)
 ```
@@ -54,8 +54,10 @@ git add sort.c
 ```
 ![ss](screenshots/screenshot4.PNG)
 
-sort.c добавлен в stage
+`sort.c` добавлен в `stage`
 
 ### 6. Как сейчас выглядит `git status`
 
 ![ss](screenshots/screenshot5.jpeg)
+
+`sort.c` перешёл в `Changes to be commited`
