@@ -58,5 +58,4 @@ git add sort.c
 
 sort.c добавлен в stage
 
-### 6. Как сейчас выглядит `git status`
 ![ss](screenshots/screenshot5.jpeg)
