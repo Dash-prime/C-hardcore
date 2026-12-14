@@ -68,4 +68,18 @@ git commit -m "Files"
 ```
 ![ss](screenshots/screenshot6.PNG)
 
-Изменения сохранены в репозитории 
+Изменения сохранены в репозитории
+
+### 8. Как сейчас выглядит `git status`
+
+![ss](screenshots/screenshot7.PNG)
+
+nothing to commit, working tree clean
+
+### 9. Добавление комментария в этот же файл
+```
+echo "Yes, Future!" >> sort.c
+```
+![ss](screenshots/screenshot8.PNG)
+
+В конец `sort.c` добавлена строка с комментарием.
