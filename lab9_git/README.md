@@ -10,7 +10,6 @@
 ```
 git status
 ```
-<img width="4548" height="2428" alt="screenshot1" src="https://github.com/user-attachments/assets/943551d5-f354-45c3-8c99-cf475ebb7602" />
 
 Показана текущая ветка `main` и состояние рабочего каталога.
 
