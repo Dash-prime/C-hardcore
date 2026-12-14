@@ -12,7 +12,7 @@
 git status
 ```
 
-![ss 3.1.1](screenshots/screenshot1.PNG)
+![ss](screenshots/screenshot1.PNG)
 
 Показана текущая ветка `main` и состояние рабочего каталога.
 
@@ -21,7 +21,7 @@ git status
 git log
 ```
 
-![ss 3.1.1](screenshots/screenshot2.PNG)
+![ss](screenshots/screenshot2.PNG)
 
 Выведен список предыдущих коммитов репозитория.
 
@@ -44,4 +44,4 @@ void bubble_sort(int arr[], int n) {
 
 ### 4. Как сейчас выглядит вывод `git status`
 
-![ss 3.1.1](screenshots/screenshot3.PNG)
+![ss](screenshots/screenshot3.PNG)
