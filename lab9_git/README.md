@@ -47,3 +47,14 @@ void bubble_sort(int arr[], int n) {
 ![ss](screenshots/screenshot3.PNG)
 
 sort.c отображается в untracked files
+
+### 5. Добавление файла в `stage` (`add`)
+```
+git add sort.c
+```
+![ss](screenshots/screenshot4.PNG)
+
+sort.c добавлен в stage
+
+### 6. Как сейчас выглядит `git status`
+![ss](screenshots/screenshot5.jpeg)
