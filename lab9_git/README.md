@@ -93,3 +93,10 @@ echo "Yes, Future!" >> sort.c
 ### 11-12. Добавление файла в `stage`, проверка `git status`
 
 ![ss](screenshots/screenshot10.PNG)
+
+Файл перешёл в `Changes to be committed`
+
+### 13. Повторное изменение файла
+```
+echo "Always ready to make some noise" >> sort.с
+```
