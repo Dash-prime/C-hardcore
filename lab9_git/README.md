@@ -61,3 +61,8 @@ git add sort.c
 ![ss](screenshots/screenshot5.jpeg)
 
 `sort.c` перешёл в `Changes to be commited`
+
+### 7. Коммит файла в репозиторий
+```
+git commit -m "Files"
+```
