@@ -66,3 +66,6 @@ git add sort.c
 ```
 git commit -m "Files"
 ```
+![ss](screenshots/screenshot6.PNG)
+
+Изменения сохранены в репозитории 
