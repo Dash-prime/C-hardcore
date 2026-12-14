@@ -39,3 +39,9 @@ void bubble_sort(int arr[], int n) {
     }
 }
 ```
+
+Создал sort.c через nano и функцию внутри файла.
+
+### 4. Как сейчас выглядит вывод `git status`
+
+![ss 3.1.1](screenshots/screenshot3.PNG)
