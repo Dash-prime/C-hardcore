@@ -92,4 +92,4 @@ echo "Yes, Future!" >> sort.c
 
 ### 11-12. Добавление файла в `stage`, проверка `git status`
 
-![ss](screenshots/screenshot9.PNG)
+![ss](screenshots/screenshot10.PNG)
