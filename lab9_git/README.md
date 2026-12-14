@@ -11,7 +11,7 @@
 ```
 git status
 ```
-![ss 3.1.1](Screenshots/screenshot1.PNG)
+![ss 3.1.1](screenshots/screenshot1.PNG)
 
 Показана текущая ветка `main` и состояние рабочего каталога.
 
