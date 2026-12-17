@@ -5,6 +5,8 @@
 
 **Рабочая папка:** [`lab9_git`](.)
 
+Основная ветка называется `main`, а не `master`.
+
 ## Оценка "3": Работа с sort.c, статусом, историей и коммитами
 
 ### 1. Определение текущей ветки
@@ -211,4 +213,36 @@ git commit -m "files"
 ### 12. `git log --oneline --graph --all`
 ```
 git log --oneline --graph --all
+```
+![ss](screenshots/screenshot26.PNG)
+
+### 13-14. Пропал ли `file2.txt` в ветке `mybranch`
+```
+git switch mybranch
+```
+```
+ls
+```
+После смены ветки 'file2.txt' остался в ветке `mybranch'
+
+![ss](screenshots/screenshot27.PNG)
+
+### 15. Разница между ветками
+```
+git diff mybranch main
+```
+![ss](screenshots/screenshot28.PNG)
+
+Показаны различия между ветками `mybranch` и `main`
+
+### 16. Скриншоты в ветке, ее коммит и пуш
+Для заполнения `README.md` я заранее создал папку [`screenshots`](screenshots) и добавлял скриншоты по ходу работы. Отправляю оставшиеся на гитхаб
+```
+git add screenshots/ README.md
+```
+```
+git commit -m "README.md_update"
+```
+```
+git push -u origin mybranch
 ```
