@@ -237,18 +237,24 @@ git diff mybranch main
 
 ### 16. Скриншоты в ветке, ее коммит и пуш
 Для заполнения `README.md` я заранее создал папку [`screenshots`](screenshots) и добавлял скриншоты по ходу работы. Отправляю оставшиеся на гитхаб
+
 ```
 git add screenshots/ README.md
 ```
+
 ```
 git commit -m "README.md_update"
 ```
+
 ```
 git push -u origin mybranch
 ```
+
 ![ss](screenshots/screenshot29.PNG)
 
 ### 17. Проверка работы
 ```
 git push -u origin main
 ```
+
+![ss](screenshots/screenshot30.PNG)
