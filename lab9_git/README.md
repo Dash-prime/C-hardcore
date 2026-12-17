@@ -119,3 +119,13 @@ git add .
 git commit -m "files"
 ```
 ![ss](screenshots/screenshot14.PNG)
+
+Правка добавлена в `stage`
+
+### 17. Запушим на удаленный репо (git push)
+
+![ss](screenshots/screenshot15.PNG)
+
+`git push`
+
+![ss](screenshots/screenshot15.PNG)
