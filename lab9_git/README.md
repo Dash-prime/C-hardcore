@@ -124,6 +124,8 @@ git commit -m "files"
 
 ### 17. Запушим на удаленный репо (git push)
 
+![ss](screenshots/screenshot15.PNG)
+
 `git push`
 
 ![ss](screenshots/screenshot15.PNG)
