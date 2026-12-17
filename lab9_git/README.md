@@ -258,3 +258,9 @@ git push -u origin main
 ```
 
 ![ss](screenshots/screenshot30.PNG)
+
+Как это выглядит на сайте:
+
+![ss](screenshots/screenshot31.PNG)
+
+На странице репозитория на GitHub видны обе ветки (`main` и `mybranch`) и загруженные файлы.
