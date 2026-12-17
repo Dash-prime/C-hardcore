@@ -246,6 +246,7 @@ git commit -m "README.md_update"
 ```
 git push -u origin mybranch
 ```
+
 ![ss](screenshots/screenshot29.PNG)
 
 ### 17. Проверка работы
