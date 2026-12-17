@@ -141,11 +141,23 @@ git checkout -b mybranch
 
 Проверен список веток и подтверждено переключение на `mybranch`.
 
-### 4. Как изменяется вывод `git status` при переключении между `main` и новой веткой
-Вывод на ветке `main`:
+### 2-3. `git branch`, `git checkout mybranch`
+Снова использую `git branch`, а затем `git checkout mybranch`, чтобы увидеть и переключиться на новую ветку.
+```
+git branch
+```
+```
+git checkout mybranch
+```
 
 ![ss](screenshots/screenshot17.PNG)
 
-Вывод на ветке `mybranch`:
+### 4. Как изменяется вывод `git status` при переключении между `main` и новой веткой
+
+Вывод на ветке `main`:
 
 ![ss](screenshots/screenshot18.PNG)
+
+Вывод на ветке `mybranch`:
+
+![ss](screenshots/screenshot19.PNG)
