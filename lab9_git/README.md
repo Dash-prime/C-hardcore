@@ -124,8 +124,28 @@ git commit -m "files"
 
 ### 17. Запушим на удаленный репо (git push)
 
-![ss](screenshots/screenshot15.PNG)
-
 `git push`
 
 ![ss](screenshots/screenshot15.PNG)
+
+Коммиты отправлены на гитхаб.
+
+---
+## Оценка "3": Ветки
+
+### 1. Используя `git checkout -b mybranch` создаю новую ветку с именем `mybranch`.
+```
+git checkout -b mybranch
+```
+![ss](screenshots/screenshot16.PNG)
+
+Проверен список веток и подтверждено переключение на `mybranch`.
+
+### 4. Как изменяется вывод `git status` при переключении между `main` и новой веткой
+Вывод на ветке `main`:
+
+![ss](screenshots/screenshot17.PNG)
+
+Вывод на ветке `mybranch`:
+
+![ss](screenshots/screenshot18.PNG)
