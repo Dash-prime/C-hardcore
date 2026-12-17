@@ -74,7 +74,7 @@ git commit -m "Files"
 
 ![ss](screenshots/screenshot7.PNG)
 
-nothing to commit, working tree clean
+nothing to commit, working tree clean(изменений нет)
 
 ### 9. Добавление комментария в этот же файл
 ```
@@ -83,3 +83,20 @@ echo "Yes, Future!" >> sort.c
 ![ss](screenshots/screenshot8.PNG)
 
 В конец `sort.c` добавлена строка с комментарием.
+
+### 10. Как сейчас выглядит `git status`
+
+![ss](screenshots/screenshot9.PNG)
+
+Файл `sort.c` отмечен как изменённый (`modified`)
+
+### 11-12. Добавление файла в `stage`, проверка `git status`
+
+![ss](screenshots/screenshot10.PNG)
+
+Файл перешёл в `Changes to be committed`
+
+### 13. Повторное изменение файла
+```
+echo "Always ready to make some noise" >> sort.с
+```
