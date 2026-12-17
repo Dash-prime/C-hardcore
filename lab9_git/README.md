@@ -161,3 +161,27 @@ git checkout mybranch
 Вывод на ветке `mybranch`:
 
 ![ss](screenshots/screenshot20.PNG)
+
+Изменилось имя текущей рабочей ветки
+
+### 5-7. file1.txt
+Убедившись, что я нахожусь на ветке `mybranch`, создаю файл с именем `file1.txt` и записываю в него свое имя. Затем коммит:
+```
+echo "Константин" > file1.txt
+```
+
+```
+git add .
+```
+
+```
+git commit -m "files"
+```
+![ss](screenshots/screenshot22.PNG)
+![ss](screenshots/screenshot21.PNG)
+
+### 8. `git log --oneline --graph` в ветке `mybranch`
+```
+git log --oneline --graph
+```
+![ss](screenshots/screenshot23.PNG)
