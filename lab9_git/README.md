@@ -151,13 +151,13 @@ git checkout mybranch
 ```
 
 ![ss](screenshots/screenshot17.PNG)
-
+![ss](screenshots/screenshot18.PNG)
 ### 4. Как изменяется вывод `git status` при переключении между `main` и новой веткой
 
 Вывод на ветке `main`:
 
-![ss](screenshots/screenshot18.PNG)
+![ss](screenshots/screenshot19.PNG)
 
 Вывод на ветке `mybranch`:
 
-![ss](screenshots/screenshot19.PNG)
+![ss](screenshots/screenshot20.PNG)
