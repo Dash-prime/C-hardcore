@@ -185,3 +185,30 @@ git commit -m "files"
 git log --oneline --graph
 ```
 ![ss](screenshots/screenshot23.PNG)
+
+### 9-10. `git log --oneline --graph` в ветке `main`.
+```
+git switch main
+```
+Возвращаюсь на ветку `main` и просматриваю журнал
+
+![ss](screenshots/screenshot24.PNG)
+
+### 11. Новый файл с именем `file2.txt` и коммит
+```
+touch file2.txt
+```
+```
+git add file2.txt
+```
+```
+git commit -m "files"
+```
+![ss](screenshots/screenshot25.PNG)
+
+В ветке `main` создан, добавлен в индекс и закоммичен файл `file2.txt`.
+
+### 12. `git log --oneline --graph --all`
+```
+git log --oneline --graph --all
+```
