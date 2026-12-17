@@ -101,3 +101,21 @@ echo "Yes, Future!" >> sort.c
 echo "Always ready to make some noise" >> sort.с
 ```
 ![ss](screenshots/screenshot11.PNG)
+
+Изменённый `sort.c`
+
+### 14-15. Коммит и как сейчас выглядит `status`, `log`
+```
+git commit -m "files"
+```
+![ss](screenshots/screenshot12.PNG)
+![ss](screenshots/screenshot13.PNG)
+
+### 16. Добавление в stage и коммит
+```
+git add .
+```
+```
+git commit -m "files"
+```
+![ss](screenshots/screenshot14.PNG)
