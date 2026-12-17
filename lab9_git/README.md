@@ -5,6 +5,8 @@
 
 **Рабочая папка:** [`lab9_git`](.)
 
+Основная ветка называется `main`, а не `master`.
+
 ## Оценка "3": Работа с sort.c, статусом, историей и коммитами
 
 ### 1. Определение текущей ветки
@@ -124,8 +126,123 @@ git commit -m "files"
 
 ### 17. Запушим на удаленный репо (git push)
 
-![ss](screenshots/screenshot15.PNG)
-
 `git push`
 
 ![ss](screenshots/screenshot15.PNG)
+
+Коммиты отправлены на гитхаб.
+
+---
+## Оценка "3": Ветки
+
+### 1. Используя `git checkout -b mybranch` создаю новую ветку с именем `mybranch`.
+```
+git checkout -b mybranch
+```
+![ss](screenshots/screenshot16.PNG)
+
+Проверен список веток и подтверждено переключение на `mybranch`.
+
+### 2-3. `git branch`, `git checkout mybranch`
+Снова использую `git branch`, а затем `git checkout mybranch`, чтобы увидеть и переключиться на новую ветку.
+```
+git branch
+```
+```
+git checkout mybranch
+```
+
+![ss](screenshots/screenshot17.PNG)
+
+### 4. Как изменяется вывод `git status` при переключении между `main` и новой веткой
+
+Вывод на ветке `main`:
+
+![ss](screenshots/screenshot19.PNG)
+
+Вывод на ветке `mybranch`:
+
+![ss](screenshots/screenshot20.PNG)
+
+Изменилось имя текущей рабочей ветки
+
+### 5-7. file1.txt
+Убедившись, что я нахожусь на ветке `mybranch`, создаю файл с именем `file1.txt` и записываю в него свое имя. Затем коммит:
+```
+echo "Константин" > file1.txt
+```
+
+```
+git add .
+```
+
+```
+git commit -m "files"
+```
+![ss](screenshots/screenshot22.PNG)
+![ss](screenshots/screenshot21.PNG)
+
+### 8. `git log --oneline --graph` в ветке `mybranch`
+```
+git log --oneline --graph
+```
+![ss](screenshots/screenshot23.PNG)
+
+### 9-10. `git log --oneline --graph` в ветке `main`.
+```
+git switch main
+```
+Возвращаюсь на ветку `main` и просматриваю журнал
+
+![ss](screenshots/screenshot24.PNG)
+
+### 11. Новый файл с именем `file2.txt` и коммит
+```
+touch file2.txt
+```
+```
+git add file2.txt
+```
+```
+git commit -m "files"
+```
+![ss](screenshots/screenshot25.PNG)
+
+В ветке `main` создан, добавлен в индекс и закоммичен файл `file2.txt`.
+
+### 12. `git log --oneline --graph --all`
+```
+git log --oneline --graph --all
+```
+![ss](screenshots/screenshot26.PNG)
+
+### 13-14. Пропал ли `file2.txt` в ветке `mybranch`
+```
+git switch mybranch
+```
+```
+ls
+```
+После смены ветки 'file2.txt' остался в ветке `mybranch'
+
+![ss](screenshots/screenshot27.PNG)
+
+### 15. Разница между ветками
+```
+git diff mybranch main
+```
+![ss](screenshots/screenshot28.PNG)
+
+Показаны различия между ветками `mybranch` и `main`
+
+### 16. Скриншоты в ветке, ее коммит и пуш
+Для заполнения `README.md` я заранее создал папку [`screenshots`](screenshots) и добавлял скриншоты по ходу работы. Отправляю оставшиеся на гитхаб
+```
+git add screenshots/ README.md
+```
+```
+git commit -m "README.md_update"
+```
+```
+git push -u origin mybranch
+```
